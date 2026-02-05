@@ -1,0 +1,16 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node.js
+node_modules/
+
+# OS / Editor
+desktop.ini
+.DS_Store
+.vscode/
+
+# Logs
+*.log

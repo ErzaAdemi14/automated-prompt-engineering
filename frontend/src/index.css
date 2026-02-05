@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  background-color: #0f1117;
+  color: #e6e6eb;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+.container {
+  max-width: 760px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 0.3em;
+}
+
+.subtitle {
+  text-align: center;
+  color: #9aa0b4;
+  margin-bottom: 30px;
+}
+
+/* INPUT */
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #2a2d35;
+  background-color: #1c1f26;
+  color: white;
+  font-size: 1rem;
+}
+
+input::placeholder {
+  color: #7a8096;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.25);
+}
+
+.answer-box {
+  margin-top: 30px;
+  padding: 22px 24px;
+  background-color: #1c1f26;
+  border-radius: 16px;
+  border-left: 4px solid #6c63ff;
+  line-height: 1.7;
+  font-size: 1rem;
+  white-space: pre-wrap;
+
+  max-height: 420px;
+  overflow-y: auto;
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  scroll-behavior: smooth;
+}
+
+.answer-box::-webkit-scrollbar {
+  width: 6px;
+}
+
+.answer-box::-webkit-scrollbar-thumb {
+  background-color: #3a3f4b;
+  border-radius: 6px;
+}
+
+.answer-box.faded {
+  opacity: 0.45;
+}
+
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+button {
+  flex: 1;
+  padding: 13px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.primary {
+  background: linear-gradient(135deg, #2a2f3a, #353b48);
+  color: #dfe3ff;
+}
+
+.secondary {
+  background-color: #1a1d24;
+  color: #9aa0b4;
+}
+
+
+.skeleton {
+  margin-top: 30px;
+  padding: 22px;
+  background-color: #1c1f26;
+  border-radius: 16px;
+  border-left: 4px solid #6c63ff;
+}
+
+.skeleton-line {
+  height: 14px;
+  background: linear-gradient(
+    90deg,
+    #2a2d35 25%,
+    #3a3f4b 37%,
+    #2a2d35 63%
+  );
+  background-size: 400% 100%;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  animation: shimmer 1.4s ease infinite;
+}
+
+.skeleton-line.short {
+  width: 60%;
+}
+
+@keyframes shimmer {
+  0% { background-position: 100% 0; }
+  100% { background-position: -100% 0; }
+}
